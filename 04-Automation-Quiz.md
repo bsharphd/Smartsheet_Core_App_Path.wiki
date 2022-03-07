@@ -75,15 +75,15 @@ You want to use automated Alerts to alert someone external to your organization 
 
 Choice A:
 
- 
+ ![](https://github.com/bsharphd/Smartsheet_Core_App_Path/blob/main/ainstructor_4lxfmb7za1ro3cdekceb4z6tt_public_1629519947_image%2B(3).1629519947293.png)
 
 Choice B:
 
-
+![](https://github.com/bsharphd/Smartsheet_Core_App_Path/blob/main/binstructor_4lxfmb7za1ro3cdekceb4z6tt_public_1629519991_image%2B(1).1629519991506.png)
 
 Choice C:
 
-
+![](https://github.com/bsharphd/Smartsheet_Core_App_Path/blob/main/cinstructor_4lxfmb7za1ro3cdekceb4z6tt_public_1629520041_image%2B(4).1629520041357.png)
 
 *  Choice A
 *  Choice B
