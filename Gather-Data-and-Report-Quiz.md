@@ -111,7 +111,7 @@ Which feature in a sheet allows you to set criteria to only show certain rows wh
 *  Hide column
 *  Conditional formatting
 
-### Question 15:  Incorrect answer
+### Question 15:  Correct answer
 What is the best approach to providing a collaborator viewer access to only a subset of data that is tracked on a sheet?
 
 *  **Publish a report and give them the link**
