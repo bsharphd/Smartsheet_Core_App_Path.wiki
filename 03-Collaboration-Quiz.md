@@ -1,7 +1,7 @@
 ### Question 1:  Correct answer
 Based on the settings shown below, what permission level would Don Miller have on the sheet?
 
-
+![](https://github.com/bsharphd/Smartsheet_Core_App_Path/blob/main/instructor_6tln5evk3v7viyplh2dlmxdo1_public_1629754676_product%2Bcert%2B%2330%2B2021.1629754696927.png)
 
 Sheet Sharing Collaborators Don Miller Editor - can share sheet Don Miller Viewer workspace
 
