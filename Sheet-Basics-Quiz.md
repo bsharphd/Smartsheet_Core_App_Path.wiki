@@ -1,5 +1,5 @@
 ### Question 1:  Correct answer
-### What symbol notes the beginning of a formula?
+What symbol notes the beginning of a formula?
 
 * **=**
 * +
@@ -7,7 +7,7 @@
 * (
 
 ### Question 2:  Correct answer
-### Which is used when writing a formula to automate checking a box, raising a flag, or filling in of a star?
+Which is used when writing a formula to automate checking a box, raising a flag, or filling in of a star?
 
 * 100%
 * Yes
@@ -15,7 +15,7 @@
 * **1**
 
 ### Question 3:  Correct answer
-### Which is one of the three column types that are required to enable Card View?
+Which is one of the three column types that are required to enable Card View?
 
 * System Generated column
 * **Contact List column**
@@ -23,7 +23,7 @@
 * Date column
 
 ### Question 4:  Correct answer
-### When adding a cell link to a sheet, which can be the source of the data?
+When adding a cell link to a sheet, which can be the source of the data?
 
 * **Cell(s) in a sheet**
 * Metric widget on a dashboard
@@ -31,7 +31,7 @@
 * Cell(s) in a report
 
 ### Question 5:  Correct answer
-### When viewing a sheet, you want to have certain rows grab your attention, visually, if the task is at risk or past its due date. You can accomplish this by using which feature?
+When viewing a sheet, you want to have certain rows grab your attention, visually, if the task is at risk or past its due date. You can accomplish this by using which feature?
 
 * Highlight changes
 * Alerts
@@ -39,7 +39,7 @@
 * **Conditional formatting**
 
 ### Question 6:  Correct answer
-### Which formula is the most scalable way to count the indented rows under "Carl Jackson", knowing that you will be adding additional rows within this hierarchy?
+Which formula is the most scalable way to count the indented rows under "Carl Jackson", knowing that you will be adding additional rows within this hierarchy?
 
 Screenshot of Smartsheet. Four columns are included: Opportunity, Rep, Sales Stage, and Product. The first row reads "Sales Pipeline- West". The next row indented under that reads "Carl Jackson". Under that is indented six rows.
 
@@ -49,7 +49,7 @@ Screenshot of Smartsheet. Four columns are included: Opportunity, Rep, Sales Sta
 * **=COUNT(CHILDREN())**
 
 ### Question 7:  Correct answer
-### Which function can be used in conjunction with another function such as COUNT() to reference all the cells directly indented under a parent row?
+Which function can be used in conjunction with another function such as COUNT() to reference all the cells directly indented under a parent row?
 
 * PARENT()
 * **CHILDREN()**
@@ -57,7 +57,7 @@ Screenshot of Smartsheet. Four columns are included: Opportunity, Rep, Sales Sta
 * RANGE()
 
 ### Question 8:  Correct answer
-### Scenario: Juan is currently managing the development of a new product. He has a team of four individuals with whom he assigns various tasks. Juan wants to quickly see tasks assigned to each person and reassign tasks as needed.
+Scenario: Juan is currently managing the development of a new product. He has a team of four individuals with whom he assigns various tasks. Juan wants to quickly see tasks assigned to each person and reassign tasks as needed.
 
 Question: Which one of the options below would be the most efficient way for Juan to accomplish this?
 
@@ -67,7 +67,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * Juan needs to create and use a filter for each assignee and then return to the sheet to reassign tasks.
 
 ### Question 9:  Correct answer
-### Which column type would be best for visually representing the status of a row item?
+Which column type would be best for visually representing the status of a row item?
 
 * **Symbols column**
 * Dropdown List column
@@ -75,7 +75,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * Emoji column
 
 ### Question 10:  Correct answer
-### What level of hierarchy should the CHILDREN() function should be placed on?
+What level of hierarchy should the CHILDREN() function should be placed on?
 
 * All child rows
 * Last child row
@@ -83,7 +83,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * **Parent row**
 
 ### Question 11:  Correct answer
-### Which column type would be best for tracking when a row was added to a sheet?
+Which column type would be best for tracking when a row was added to a sheet?
 
 * Date column
 * Auto-Number column
@@ -91,7 +91,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * **Created (Date) System column**
 
 ### Question 12:  Correct answer
-### Which feature would you use to change the visual styling of a sheet based on an identified trigger?
+Which feature would you use to change the visual styling of a sheet based on an identified trigger?
 
 * Format painter
 * Highlighting tool
@@ -99,7 +99,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * **Conditional formatting**
 
 ### Question 13:  Correct answer
-### Which conditional formatting rule takes priority in this situation?
+Which conditional formatting rule takes priority in this situation?
 
 * Conditional formatting menu depicting two conditional formatting rules
 * The one at the bottom
@@ -108,7 +108,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * None
 
 ### Question 14:  Correct answer
-### Which formula would you use to add up sales opportunities for the Western region?
+Which formula would you use to add up sales opportunities for the Western region?
 
 * =COUNTIF(Region:Region, "Western", [Opportunity Value]:[Opportunity Value])
 * **=SUMIF(Region:Region, "Western", [Opportunity Value]:[Opportunity Value])**
@@ -116,7 +116,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * =SUMIF([Opportunity Value]:[Opportunity Value], Region:Region, "Western")
 
 ### Question 15:  Correct answer
-### I am adding a field called "Budget Total" in the Sheet summary of a sheet. What is the syntax to reference the "Budget Total" field in a formula?
+I am adding a field called "Budget Total" in the Sheet summary of a sheet. What is the syntax to reference the "Budget Total" field in a formula?
 
 * #Budget Total
 * **[Budget Total]#**
@@ -124,7 +124,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * #[Budget Total]
 
 ### Question 16:  Correct answer
-### What symbols must be placed around a column name in a formula if the name includes a space, special characters, or numbers?
+What symbols must be placed around a column name in a formula if the name includes a space, special characters, or numbers?
 
 * { } Curly brackets
 * ( ) Parentheses
@@ -132,7 +132,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * **[ ] Square brackets**
 
 ### Question 17:  Correct answer
-### When hierarchy is applied to a row, where will it be visible?
+When hierarchy is applied to a row, where will it be visible?
 
 * Row action indicators column
 * **Primary column**
@@ -140,7 +140,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * System column
 
 ### Question 18:  Correct answer
-### Which column type would be best for assigning tasks to individual team members?
+Which column type would be best for assigning tasks to individual team members?
 
 * Dropdown List column
 * Created by System column
@@ -148,7 +148,7 @@ Question: Which one of the options below would be the most efficient way for Jua
 * Text/Number column
 
 ### Question 19:  Correct answer
-### Which view must include two date columns in order to be displayed?
+Which view must include two date columns in order to be displayed?
 
 * Calendar
 * Card
