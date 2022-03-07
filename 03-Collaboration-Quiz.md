@@ -66,7 +66,7 @@ Which allows you to quickly identify and review the changes that have been made 
 *  Symbols column type
 *  **Highlight changes**
 
-### Question 9:  Incorrect answer
+### Question 9:  Correct answer
 Both sharing and publishing are features that can be used to give view only access to a sheet. What is the difference between sharing a sheet as a viewer and sending a published link?
 
 *  Shared sheets reflect changes in real-time, published sheets do not
@@ -90,7 +90,7 @@ When adding a new collaborator to a sheet or workspace, what should be customize
 *  Permissions
 *  Collaborators
 
-### Question 12:  Incorrect answer
+### Question 12:  Correct answer
 What is the minimum permission level you need to add or edit the options available in the Column Properties section of a dropdown list column?
 
 *  Editor - Can't share
